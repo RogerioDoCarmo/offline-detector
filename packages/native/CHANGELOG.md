@@ -1,5 +1,17 @@
 # @rogeriodocarmo/offline-detector-native
 
+## 0.1.3
+
+### Patch Changes
+
+- 844cbda: Add npm keywords, a homepage and a bug tracker link to the package metadata, so the packages are
+  easier to find.
+- 469be73: Move the full-screen title focus to `AccessibilityInfo.sendAccessibilityEvent`, because
+  `setAccessibilityFocus` is deprecated in React Native.
+- Updated dependencies [844cbda]
+  - @rogeriodocarmo/offline-detector-core@0.1.3
+  - @rogeriodocarmo/offline-detector-react@0.1.3
+
 ## 0.1.2
 
 ### Patch Changes
