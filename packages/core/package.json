@@ -1,6 +1,6 @@
 {
   "name": "@rogeriodocarmo/offline-detector-core",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Framework-free state machine and reachability probe that tells you whether the app has real internet. Early development (0.x).",
   "license": "MIT",
   "homepage": "https://rogeriodocarmo.github.io/offline-detector/",

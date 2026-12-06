@@ -1,6 +1,6 @@
 {
   "name": "@rogeriodocarmo/offline-detector-web",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Snackbar, banner and indicator that show when a React web app has no internet. Early development (0.x).",
   "license": "MIT",
   "homepage": "https://rogeriodocarmo.github.io/offline-detector/",
