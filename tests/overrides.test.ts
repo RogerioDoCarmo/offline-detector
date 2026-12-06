@@ -14,6 +14,7 @@ const EXPECTED: Record<string, string> = {
   'body-parser@1': '^1.20.9',
   'fast-uri': '^3.1.9',
   'follow-redirects': '^1.16.2',
+  'http-proxy-middleware@2': '^2.0.11',
   'joi@17': '^17.13.9',
   katex: '^0.18.2',
   'markdown-it': '^15.0.3',
@@ -55,6 +56,8 @@ describe('pnpm overrides for vulnerable transitive dependencies', () => {
     ['node-forge', '1.4.0'],
     ['joi', '17.13.8'],
     ['follow-redirects', '1.16.1'],
+    ['http-proxy-middleware', '2.0.10'],
+    ['next', '16.4.3'],
   ])('the lockfile no longer resolves %s@%s', (name, version) => {
     expect(lockfile).not.toContain(`\n  ${name}@${version}`);
   });

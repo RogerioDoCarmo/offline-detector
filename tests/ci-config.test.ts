@@ -115,8 +115,8 @@ describe('every workflow', () => {
     // Resolved with `gh api repos/<owner>/<repo>/git/ref/tags/<tag>`, dereferencing annotated tags.
     const wanted: Record<string, string> = {
       'SonarSource/sonarqube-scan-action':
-        'e805d875275f728fac1885b413934be6d7c63f65 # v8',
-      'chromaui/action': '2b75e3340bcec86b4ae38c6a10f14831114e8137 # v18.14.3',
+        '70bad232163b09d998ea0707ee80c0ec80798c16 # v8',
+      'chromaui/action': '0a7067e5ffc663a631b14db505d8a94b26e1bf2f # v18.15.3',
       'reactivecircus/android-emulator-runner':
         'a421e43855164a8197daf9d8d40fe71c6996bb0d # v2',
     };
