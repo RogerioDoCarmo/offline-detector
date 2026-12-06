@@ -68,7 +68,7 @@ describe('sonarcloud', () => {
       s.uses?.startsWith('SonarSource/sonarqube-scan-action'),
     );
     expect(steps[index].uses).toBe(
-      'SonarSource/sonarqube-scan-action@e805d875275f728fac1885b413934be6d7c63f65',
+      'SonarSource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16',
     );
     expect(steps[index]['continue-on-error']).toBe(true);
     expect(steps[index].if).toBe(
