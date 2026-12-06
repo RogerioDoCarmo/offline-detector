@@ -1,5 +1,12 @@
 # @rogeriodocarmo/offline-detector-core
 
+## 0.1.3
+
+### Patch Changes
+
+- 844cbda: Add npm keywords, a homepage and a bug tracker link to the package metadata, so the packages are
+  easier to find.
+
 ## 0.1.2
 
 ### Patch Changes
