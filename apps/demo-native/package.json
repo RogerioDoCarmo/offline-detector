@@ -30,7 +30,7 @@
   "devDependencies": {
     "@react-native-community/datetimepicker": "9.2.2",
     "@react-native-community/slider": "5.2.2",
-    "@storybook/addon-ondevice-actions": "10.7.1",
+    "@storybook/addon-ondevice-actions": "11.0.1",
     "@storybook/addon-ondevice-controls": "10.7.1",
     "@storybook/react-native": "10.7.1",
     "@storybook/react-native-ui-lite": "10.7.1",
